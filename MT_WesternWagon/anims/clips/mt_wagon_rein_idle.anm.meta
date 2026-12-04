@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{A4543255798F5B78}AMTMods/MT_WesternWagon/anims/clips/mt_wagon_rein_idle.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_wagon_rein_idle.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

@@ -1,0 +1,14 @@
+MetaFileClass {
+ Name "{2ADAC2D518BB17FB}AMTMods/MT_WesternWagon/anims/clips/mt_wagon_rein_steer.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceFile "mt_wagon_rein_steer.txa"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass LINUX : PC {
+  }
+ }
+}

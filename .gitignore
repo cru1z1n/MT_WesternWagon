@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.biprivatekey
+*.pbo
+*.bisign
+*.log
+*.RPT
+/outputs/*
+!/outputs/MT_WesternWagon/
+/outputs/MT_WesternWagon/*
+!/outputs/MT_WesternWagon/art-source/
+/MT_WesternWagon/anims/player_main/

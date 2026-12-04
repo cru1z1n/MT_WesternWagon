@@ -1,0 +1,7 @@
+# Western Freight Wagon
+
+An open one-horse wagon with a driver's bench, 140 cargo slots, an articulated front axle, and separately animated wheels. It requires [DayZ Horse](https://steamcommunity.com/sharedfiles/filedetails/?id=3295021220) and that Workshop mod's requirements, [CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) and [Survivor Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2918418331). Load Western Wagon after the horse dependency on the server and all clients. Copy the wagon's public key to the server's `keys` directory.
+
+Spawn `MT_WesternWagon` with the admin tools. Line up a tame, bridled horse about 3 m in front of the wagon, both facing the same way. With empty hands, aim at the wagon and choose **Hitch horse to wagon**, then **Take the reins**. Use **W** to walk and hold **Shift+W** to build from a trot to a gallop. Release **Shift** while holding **W** to ease back to a walk. Use **A/D** to turn the horse and **S** to back up. The front axle follows the horse's pull as it moves. **F** or **Space** requests a stop and dismount. Once out, use **Unhitch horse** from beside the wagon. The hitch releases when the wagon is removed and starts unhitched after a server restart.
+
+The wagon, harness, reins, draft traces, and two-handed rein pose are original assets. The driver gathers the inside rein and lets out the other one when steering. The wagon uses the separately installed horse mod for the horse's model, movement, and animations.
